@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Acil</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Animate.css -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body class="flex justify-center items-center min-h-screen bg-cover bg-center"
+<body style="background-image: url(https://media.istockphoto.com/id/1180184210/photo/sky-cloud-pink-love-sweet-love-color-tone-for-wedding-card-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=EqbluxGO7FrlSG19YSvQGlE1LF_LDT1la5-yI6-gT8k=);"
+style="background-image: url();">
+
+    <!-- CARD KONTAINER -->
+    <div id="kartu" class="bg-white border px-10 py-8 border-4 border-gray-300 shadow-xl rounded-xl text-center animate_animated animate_backInDown w-80">
+
+        <!-- Halaman pertama -->
+        <h1 class="text-3xl text-pink-500 font-bold">Happy Birthday Acil!</h1>
+        <h1 class="text-3xl text-pink-500 animate__animated animate__pulse animate__infinite font-bold">Nova Indriyani</h1> 
+        <button class="p-2 bg-pink-300 text-white rounded mt-5 hover:bg-pink-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada animate__infinite"onclick="ubahKartu()"
+        >
+            Klik Disini Yoo!!
+        </button>
+    </div>
+
+    <!-- CONFETTI (optional) -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+
+    <script>
+        function ubahKartu() {
+            const kartu = document.getElementById("kartu");
+
+            // ubah tampilan card
+            kartu.innerHTML = `
+            <h1 class="font-semibold text-lg text-pink-500 animate_animated animate_zoomIn text-center">
+                🎉 Selamat Ulang Tahun ACIL 🎉 <br><br>
+                Walaupun sudah masing-masing sekarang, di hari spesial ini semoga Allah<br>
+                menjaga setiap langkahmu, tercapai semua yang dicita-citakan, dimudahkan<br>
+                setiap urusan, diberi kesehatan, dilancarkan rezeki, dan selalu<br>
+                dilimpahkan kebahagiaan. Semoga Acil jadi pribadi yang kuat, semakin dewasa,<br>
+                dan selalu istiqomah dalam kebaikan. 💐💛
+            </h1>
+            <h2 class="mt-3 animate__animated animate__fadeIn">
+            - Dari : Ahlal Dzikri -
+             </h2>
+            <button class="p-2 bg-pink-300 text-white rounded mt-5 hover:bg-pink-900 transition ease-in w-full animate__animated animate__delay-1s animate__heartBeat animate__infinite"
+            onclick="refresh()"
+        >
+        See You Next Time
+    </button>
+            `;
+            
+
+            }
+        function refresh() {
+            location.reload();
+        // efek confetti keluar saat klik
+        confetti({
+            particleCount: 150,
+            spread: 90,
+            origin: { y: 0.6 }
+        });
+        }
+    </script>
+</body>
+
+</html>
